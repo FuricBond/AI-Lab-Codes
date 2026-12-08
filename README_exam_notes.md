@@ -137,3 +137,10 @@ x = x + v
   You can replace `validationAcc()` with real training if asked.
 - **Q46/Q56 images**: a 20x40 synthetic "scan" (background, organ, bright spot) shown as ASCII characters.
 - Data (graphs, coordinates, costs) is made up but realistic. If the examiner gives you data, change the arrays at the top of the file.
+
+
+
+
+
+
+Give me the Code for this Problem Statement in C++ and make sure it does not look like AI generated make it humanize and i don't want any commands in that just pure code 
